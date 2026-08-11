@@ -1,0 +1,41 @@
+============================================================
+  財務分析レポート / Laporan Analisis Keuangan
+  対象期間 / Periode: 2023年1月 ～ 2024年12月
+  出力日時 / Dicetak: 2026年08月11日 15:35
+============================================================
+
+【損益計算書サマリー / Ringkasan Laporan Laba Rugi (P&L)】
+
+  ── 2023年 / Tahun 2023 ──────────────────────────
+  Pendapatan       / 売上高     : ¥213,455,000
+  Harga Pokok      / 売上原価   : ¥110,789,000  (51.9%)
+  Laba Kotor       / 売上総利益 : ¥102,666,000  (粗利率 46.9%)
+  Biaya Operasional/ 販管費     : ¥42,232,000
+  Laba Operasional / 営業利益   : ¥60,434,000  (利益率 26.4%)
+  Laba Bersih      / 経常利益   : ¥61,124,000
+
+  ── 2024年 / Tahun 2024 ──────────────────────────
+  Pendapatan       / 売上高     : ¥170,418,000
+  Harga Pokok      / 売上原価   : ¥116,988,000  (68.6%)
+  Laba Kotor       / 売上総利益 : ¥53,430,000  (粗利率 22.6%)
+  Biaya Operasional/ 販管費     : ¥42,286,000
+  Laba Operasional / 営業利益   : ¥11,144,000  (利益率 -6.7%)
+  Laba Bersih      / 経常利益   : ¥12,586,000
+
+━━━ 損益分岐点分析 / Analisis Break-Even Point ━━━━━━━━
+
+  2023年 / Tahun 2023:
+    Titik Impas    / 損益分岐点  : ¥63,032,000
+    Margin of Safety / 安全余裕率: 70.5%
+    Margin Kontribusi / 限界利益率: 40.2%
+
+  2024年 / Tahun 2024:
+    Titik Impas    / 損益分岐点  : ¥118,561,000
+    Margin of Safety / 安全余裕率: 30.4%
+    Margin Kontribusi / 限界利益率: 21.4%
+
+━━━ 前年比成長率 / Tingkat Pertumbuhan vs Tahun Lalu ━━━
+
+  Pertumbuhan Penjualan / 売上高成長率   : -14.6%
+  Pertumbuhan Laba      / 営業利益成長率 : +12.0%
+

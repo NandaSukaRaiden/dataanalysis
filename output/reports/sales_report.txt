@@ -1,0 +1,36 @@
+============================================================
+  売上分析レポート / Laporan Analisis Penjualan
+  出力日時 / Tanggal Cetak: 2026年08月11日 15:35
+============================================================
+
+【年間売上サマリー / Ringkasan Penjualan Tahunan】
+
+  2023年 / Tahun 2023:
+    Total Penjualan / 総売上   : ¥1,060,707,870
+    Jumlah Transaksi / 取引件数: 613 件
+    Rata-rata / 平均売上       : ¥1,730,355
+
+  2024年 / Tahun 2024:
+    Total Penjualan / 総売上   : ¥957,515,380
+    Jumlah Transaksi / 取引件数: 587 件
+    Rata-rata / 平均売上       : ¥1,631,202
+
+【都市別売上ランキング / Ranking Penjualan per Kota】
+
+  1. 東京  ¥625,907,000  (Kontribusi/構成比: 31%)
+  2. 大阪  ¥322,664,245  (Kontribusi/構成比: 16%)
+  3. 名古屋  ¥308,543,740  (Kontribusi/構成比: 15.3%)
+  4. 札幌  ¥204,852,605  (Kontribusi/構成比: 10.2%)
+  5. 福岡  ¥193,884,970  (Kontribusi/構成比: 9.6%)
+  6. 仙台  ¥129,688,180  (Kontribusi/構成比: 6.4%)
+  7. 京都  ¥127,665,915  (Kontribusi/構成比: 6.3%)
+  8. 広島  ¥105,016,595  (Kontribusi/構成比: 5.2%)
+
+【担当者別売上ランキング 2024 / Ranking Tenaga Penjual 2024】
+
+  1. 山田美咲  ¥181,300,705  (106 transaksi/件)
+  2. 小林奈々  ¥169,499,940  (90 transaksi/件)
+  3. 鈴木花子  ¥169,038,335  (103 transaksi/件)
+  4. 中村大輔  ¥152,945,810  (96 transaksi/件)
+  5. 田中一郎  ¥152,679,855  (98 transaksi/件)
+  6. 佐藤健  ¥132,050,735  (94 transaksi/件)

@@ -1,0 +1,49 @@
+============================================================
+  在庫分析レポート / Laporan Analisis Stok
+  出力日時 / Dicetak: 2026年08月11日 15:35
+============================================================
+
+【在庫ステータス概要 / Ringkasan Status Stok】
+
+  要発注 / Perlu Pesan:
+    Jumlah Produk / 商品数 : 5 品目 (10.0%)
+    Nilai Stok / 在庫金額 : ¥7,418,500
+
+  過剰 / Berlebih:
+    Jumlah Produk / 商品数 : 36 品目 (72.0%)
+    Nilai Stok / 在庫金額 : ¥441,672,600
+
+  適正 / Normal:
+    Jumlah Produk / 商品数 : 9 品目 (18.0%)
+    Nilai Stok / 在庫金額 : ¥32,853,200
+
+━━━ 要発注・欠品リスト / Daftar Barang Perlu Dipesan ━━━━
+  Total 5 produk / 5 商品 perlu dipesan segera
+  Estimasi Biaya / 推定発注金額: ¥13,200,100
+
+  [要発注] 商品A4  (食料品)
+    Stok/現在庫: 9 unit  |  Pesan/発注推奨: 47 unit  |  Pemasok/仕入先: サプライヤーD
+  [要発注] 商品W5  (電子機器)
+    Stok/現在庫: 30 unit  |  Pesan/発注推奨: 72 unit  |  Pemasok/仕入先: サプライヤーC
+  [要発注] 商品T3  (家具)
+    Stok/現在庫: 32 unit  |  Pesan/発注推奨: 80 unit  |  Pemasok/仕入先: サプライヤーA
+  [要発注] 商品R9  (スポーツ用品)
+    Stok/現在庫: 74 unit  |  Pesan/発注推奨: 120 unit  |  Pemasok/仕入先: サプライヤーA
+  [要発注] 商品X3  (スポーツ用品)
+    Stok/現在庫: 81 unit  |  Pesan/発注推奨: 111 unit  |  Pemasok/仕入先: サプライヤーC
+
+━━━ カテゴリ別在庫状況 / Status Stok per Kategori ━━━━━━
+
+  スポーツ用品  ¥104,100,800   [欠品:0 要発注:2 適正:0 過剰:7]
+  衣類          ¥103,144,100   [欠品:0 要発注:0 適正:1 過剰:7]
+  電子機器    ¥102,990,300   [欠品:0 要発注:1 適正:3 過剰:9]
+  食料品       ¥76,435,300    [欠品:0 要発注:1 適正:2 過剰:4]
+  化粧品       ¥59,968,200    [欠品:0 要発注:0 適正:2 過剰:5]
+  家具          ¥35,305,600    [欠品:0 要発注:1 適正:1 過剰:4]
+
+━━━ 仕入先別在庫金額 / Nilai Stok per Pemasok ━━━━━━━━━
+
+  サプライヤーC  ¥179,774,300  (欠品:0件 / 0 item habis)
+  サプライヤーB  ¥129,697,500  (欠品:0件 / 0 item habis)
+  サプライヤーD  ¥101,053,200  (欠品:0件 / 0 item habis)
+  サプライヤーA  ¥71,419,300  (欠品:0件 / 0 item habis)
